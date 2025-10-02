@@ -1,0 +1,10 @@
+prefix=/boot/home/src/Drivers/RadeonGfx/install
+includedir=${prefix}/develop/headers
+libdir=${prefix}/lib
+
+Name: libdrm_radeon
+Description: Userspace interface to kernel DRM services for radeon
+Version: 2.4.110
+Requires.private: libdrm
+Libs: -L${libdir} -ldrm_radeon
+Cflags: -I${includedir} -I${includedir}/libdrm

@@ -1,0 +1,4 @@
+# --- DO NOT MODIFY THIS LINE -- AUTO-DEPENDS FOLLOW ---
+objects.x86_64-cc13-debug/data.o :
+
+# --- DO NOT MODIFY THIS LINE -- AUTO-DEPENDS PRECEDE ---

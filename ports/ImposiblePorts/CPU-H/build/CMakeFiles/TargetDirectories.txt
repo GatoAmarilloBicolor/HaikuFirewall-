@@ -1,0 +1,7 @@
+/boot/home/src/ports/ImposiblePorts/CPU-H/build/CMakeFiles/cpu-h.dir
+/boot/home/src/ports/ImposiblePorts/CPU-H/build/CMakeFiles/edit_cache.dir
+/boot/home/src/ports/ImposiblePorts/CPU-H/build/CMakeFiles/rebuild_cache.dir
+/boot/home/src/ports/ImposiblePorts/CPU-H/build/CMakeFiles/list_install_components.dir
+/boot/home/src/ports/ImposiblePorts/CPU-H/build/CMakeFiles/install.dir
+/boot/home/src/ports/ImposiblePorts/CPU-H/build/CMakeFiles/install/local.dir
+/boot/home/src/ports/ImposiblePorts/CPU-H/build/CMakeFiles/install/strip.dir

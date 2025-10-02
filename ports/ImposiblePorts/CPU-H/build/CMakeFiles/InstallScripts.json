@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/boot/home/src/ports/ImposiblePorts/CPU-H/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

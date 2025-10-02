@@ -1,0 +1,16 @@
+# Jamfile for CPU-H
+
+# Define HAIKU_TOP if not already set (e.g., by the build environment)
+HAIKU_TOP ?= /boot/system/develop ;
+
+# Project-specific definitions
+APP_NAME = cpu-h ;
+
+SOURCES = main_gui.cpp MainWindow.cpp CPUView.cpp cpu_info_cli.cpp logger.cpp options.cpp util.cpp data.cpp ;
+
+LIBS = be app interface support ;
+
+PROJECT_TYPE = APP ;
+
+# Include Haiku's standard build rules
+include /boot/system/develop/etc/Jamrules ;
