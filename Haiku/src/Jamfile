@@ -1,0 +1,16 @@
+# Jamfile for Haiku Firewall application
+
+# Define the application target
+Executable firewall : 
+    main.cpp 
+    FirewallCore.cpp 
+    FirewallGUI.cpp 
+    FirewallAuth.cpp 
+    FirewallLogger.cpp
+    AnomalyDetector.cpp
+;
+
+# Link against necessary libraries
+# Note: -lbe, -lroot, -lnetwork are Haiku specific libraries
+# -lssl, -lcrypto are for OpenSSL
+LinkLibraries firewall : be root network ssl crypto ;

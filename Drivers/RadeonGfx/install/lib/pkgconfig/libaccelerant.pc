@@ -1,9 +1,0 @@
-prefix=/boot/home/src/Drivers/RadeonGfx/install
-includedir=${prefix}/develop/headers
-libdir=${prefix}/lib
-
-Name: libaccelerant
-Description: accelerant
-Version: 0.1
-Libs: -L${libdir} -laccelerant
-Cflags: -I${includedir}/accelerant

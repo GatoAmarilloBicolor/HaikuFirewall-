@@ -1,0 +1,10 @@
+# Jamfile for the Haiku Firewall Kernel Module
+
+# Define the target as a kernel add-on with a specific name.
+KernelAddon firewall_kmod ;
+
+# List the source files.
+SRCS =
+	firewall_kmod.cpp
+;
+

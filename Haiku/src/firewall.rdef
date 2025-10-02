@@ -1,0 +1,10 @@
+resource app_signature "application/x-firewall-app";
+resource app_version {
+	major = 1,
+	middle = 0,
+	minor = 0,
+	variety = 0,
+	internal = 0,
+	short_info = "Haiku Firewall",
+	long_info = "A basic firewall application for Haiku."
+};
